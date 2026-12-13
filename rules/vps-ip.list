@@ -1,3 +1,4 @@
-# 通过 VPS 中转访问的固定 IP（行内指定 VPS 策略组）
-IP-CIDR,164.132.87.180/32,VPS,no-resolve
-IP-CIDR,91.134.45.152/32,VPS,no-resolve
+# 通过 VPS 中转访问的固定 IP
+# 策略由引用该列表的 RULE-SET 规则的 Policy 字段手动指定。
+IP-CIDR,164.132.87.180/32,no-resolve
+IP-CIDR,91.134.45.152/32,no-resolve
